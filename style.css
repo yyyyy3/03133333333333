@@ -1,0 +1,26 @@
+*{
+border: solid 1px black;/*這裡是css的通配符選擇器,會套用到所有的元素,讓它們都有一個黑色的邊
+}
+html{
+border: solid 1px ☐red;/*這裡是針對htm1元素的樣式,讓整個網頁有一個紅色的邊框*/
+background-color: ☐aqua;/*這裡是設定網頁的背景顏色為水藍色*/
+height:100%;/*這裡是設定html元素的高度為100%,讓它能夠填滿整個瀏覽器的高度*/
+width: 100%;/*這裡是設定html元素的寬度為100%,讓它能夠填滿整個瀏覽器的寬度*/
+}
+
+body{
+
+border: solid 1px blue;/*這裡是針對body元素的樣式,讓網頁的內容有一個藍色的邊框*/
+/* background-color:yellow;這裡是設定網頁內容的背景顏色為黃色*/
+height:100%;/*這裡是設定body元素的高度為100%,讓它能夠填滿htm1元素的高度*/
+width:100%;/*這裡是設定body元素的寬度為100%,讓它能夠填滿html元素的寬度*/
+}
+
+.card{
+border: solid 1px green;/*這裡是針對class "card"的元素的樣式,讓它有一個綠色的邊框*/
+/* background-color: pink;這裡是設定class "card"的元素的背景顏色為粉紅色*/
+height:500px;/*這裡是設定class "card"的元素的高度為500像素*/
+width:800px;/*這裡是設定class "card"的元素的寬度為800像素*/
+/*·這裡是設定class "card"的元素的外邊距為自動,讓它能夠水平置中*/
+display:flex;/*.這裡是設定class"card"的元素使用flexbox佈局,讓它的子元素可以並排顯示*/
+}
